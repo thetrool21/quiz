@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="container">
+        <h1 class="guessed-number" id="guessed-number">?</h1>
+        <input type="text" id="guess-input" placeholder="Masukan Tebakanmu"/>
+        <button type="button" class="click-guess" onclick="checkAnswer()">Tebak</button>
+    </div>
+    <script>
+        let randomNumber = Math.floor(Math.random() * 10) * 1;
+        console.log(randomNumber);
+        function checkAnswer(){
+            let guessedNumber = document.getElementById('guessed-number');
+            let guessInput = document.getElementById('guess-input');
+
+            if(randomNumber == guessInput.value) {
+                alert('Selamat!!!, anda benar menebak angka ' + randomNumber);
+            } else {
+                alert('Maaf:/, anda salah menebak angka ' + randomNumber);
+            }
+        }
+    </script>
+</body>
+</html>
